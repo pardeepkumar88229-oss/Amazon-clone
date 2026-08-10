@@ -1,0 +1,428 @@
+ body{
+    font-family: Arial, Helvetica, sans-serif
+ }
+ 
+ .main{
+            background-color: rgba(1, 14, 26, 0.936);
+            width: 101.1%;
+            display: flex;
+            position: sticky;
+            top: 0%;
+            z-index: 1;
+            align-items: center;
+            align-content: center;
+            gap: 10px;
+            overflow-x: hidden;
+            
+           
+            
+        }
+        #amzonimg{
+            height: 90px;
+            width: 150px;
+            padding-left: 15px;
+            padding-right: 15px;
+
+        }
+       
+        .item1{
+            color: rgba(209, 206, 206, 0.886);
+            width: 230px;
+          font-size: large;
+        }
+        .update{
+            color: white;
+            
+        }
+        #all{
+            background-color: rgba(245, 239, 245, 0.916);
+            padding: 12px;
+            border:  0px;
+            margin-left: 28px;
+            
+            border-top-left-radius: 10%;
+            border-bottom-left-radius: 10%;
+        }
+        .div1{
+           position: absolute;
+            margin-left: 490px;
+        }
+        .div2{
+            position: relative;
+            margin-left: 400px;
+        }
+        .item2{z-index: 1; }
+       
+        .input{
+            text-align: center;
+            font-size: large;
+            width: 549px;
+            height: 46px;
+            padding: 11px;
+            color: black;
+             border: 4px solid ;
+              border-radius: 11px;
+            transition: 0.3s;
+        }
+        .input:focus{
+             border-color: rgb(247, 169, 66);
+           
+            box-shadow: 0 0 8px rgb(247, 169, 66);
+            
+          
+           
+            outline: none;
+        }
+        #search{
+            background-color: rgb(247, 169, 66);
+          padding: 18px;
+          margin-left: 8px;
+          padding-bottom: 19px;
+          border: solid 1px  rgb(247, 169, 66);
+          border-top-right-radius: 10%;
+          border-bottom-right-radius: 10%;
+           
+        }
+        .item3{
+            padding-left: 20px;
+            display: flex;
+        }
+        .item3 .div3{
+            margin-top: 19px; 
+            color: white;
+        }
+        .item3 .div3 img{
+            height: 16px;
+             width: 25px;
+        }
+        .item3 .div4{
+            color: white; 
+            margin-top: 17px;
+             margin-left: 5px;
+        }
+        .item3 .div4 strong{
+            max-width: 20px;
+             font-size: large;
+        }
+        #EN{
+            background-color: rgba(1, 14, 26, 0.936);
+            color: white;
+           border: rgba(1, 14, 26, 0.936);
+           margin-top: 26.5px;
+           height: 10px;
+            margin-left: 1px;
+        }
+        .item4{
+            color: white;
+            padding-left: 20px;
+            padding-right: 10px;
+        }
+        .item4 select{
+            background-color: rgba(1, 14, 26, 0.936);
+            border: rgba(1, 14, 26, 0.936); 
+            color: white;
+        }
+        .item5{
+            color: white;
+            padding-left: 15px;
+            padding-right: 25px;
+        }
+
+       .item6{
+        color: white; font-size: larger;
+       }
+          
+        .nav{
+            background-color: rgba(10, 21, 39, 0.886);
+             display: flex;
+            align-items: center;
+            align-content: center;
+            gap: 28px;
+            width: 101.1%;
+            height: 50px;
+            color: white;
+        }
+        .burger{
+            width: 68px; 
+            height: 33px;
+            margin-left: 28px; 
+            padding-top: 10px;
+        }
+        .burger:hover{
+            border: 1px solid;
+        }
+        .bur{
+            position: absolute;
+            margin-left: 10px;
+        }
+       
+
+         .All{
+            padding-left: 40px;
+            position: relative;
+         }
+         .box1-select{
+            border: rgba(11, 24, 44, 0.886);
+             color: white;
+             background-color: rgba(11, 24, 44, 0.886);
+         }
+         .box1a{
+            font-size: x-large; 
+            padding-left: 110px;
+         }
+
+         .a1{
+            color: white;
+            text-decoration: none;
+         }
+       
+          a{
+            color: rgb(17, 100, 172);
+            text-decoration: none;
+        }
+        .main-img img{
+            height: 600px;
+            overflow-x: hidden;
+            width: 100%;
+            position: absolute;
+        }
+
+         #main0{
+            display: flex;
+            position: relative;
+            
+            gap: 22px;
+        }
+
+          .main1{
+            background-color: rgb(233, 231, 231);
+            display: grid;
+            grid-template-columns: 2,150px;
+            grid-template-rows: 3,100px;
+            height: 560px;
+            width: 367px;
+            justify-content: center;
+            position: relative;
+            top: 300px;
+            left: 20px;
+        }
+        .item0{
+            text-align: center;
+             text-align: justify;
+              justify-content: center;
+               padding-top: 50px; 
+               font-size: larger;
+        }
+        .allitem{
+            display: grid;
+            justify-content: center;
+            grid-template-columns: repeat(2,140px) ;
+            grid-template-rows: repeat(2,130px);
+            gap: 20px;
+           
+
+        }
+        .allitem .it1{
+            margin-bottom: 15px; 
+        }
+        .allitem .it1 img{
+             height: 100%;
+              width: 100%;
+        }
+        .allitem .it2{
+            margin-top: 15px;
+        }
+        .allitem .it2 img{
+            height: 100%;
+             width: 100%;
+        }
+       .it5{
+        padding-top: 35px;
+       }
+       .main-div5{
+              margin-top: 350px; 
+              margin-left: 20px;  
+              align-content: center; 
+              align-items: center; 
+              background-color: white;
+       }
+       .main-div5a{
+            border: 2px solid white ;
+             background-color:rgb(233, 231, 231);
+              padding-left: 20px;
+               padding-right: 20px;
+                padding-bottom: 30px;
+       }
+       .main-div5a p{
+          font-size: x-large ; 
+          margin-left: 25px;
+           color: black;
+       }
+        .main-div5a p a{
+            margin-left: 10px; 
+            font-size: 16px;
+        }
+        .main-div5b{
+          display: flex;
+           overflow-x: auto;
+            gap: 15px;
+        }
+        .div-img{
+             height: 250px;
+              width: 250px; 
+        }
+         .div-img1{
+             height: 250px;
+              width: 155px; 
+        }
+         .div-img2{
+             height: 250px;
+              width: 280px; 
+        }
+         .div-img3{
+             height: 250px;
+              width: 350px; 
+        }
+        .div-img4{
+             height: 250px;
+              width: 180px; 
+        }
+        .div-img5{
+            height: 250px;
+              width: 200px; 
+        }
+
+        .main-div6{
+            border: solid white 2px;
+             margin-left: 20px;
+              align-content: center;
+               align-items: center;
+                margin-top: 50px;
+        }
+        .main-div6a{
+            border: solid 2px white; 
+            background-color: rgb(233, 231, 231); 
+            padding-left: 20px; 
+            padding-right: 20px; 
+            padding-bottom: 36px;
+        }
+        .main-div6a p{
+             font-size: x-large ;
+              margin-left: 24px; 
+              color: black;
+        }
+        .main-div6a p a{
+            margin-left: 10px; 
+            font-size: 16px;
+        }
+        .main2{
+            display: flex;
+            gap: 22px;
+        }
+        .main3{
+            background-color: rgb(219, 218, 218);
+            display: grid;
+            grid-template-columns: 2,150px;
+            grid-template-rows: 3,100px;
+            height: 560px;
+            width: 367px;
+            justify-content: center;
+            position: relative;
+            top: 50px;
+            left: 20px;
+        }
+           .allitem2{
+            display: grid;
+            justify-content: center;
+            grid-template-columns: repeat(2,140px) ;
+            grid-template-rows: repeat(2,130px);
+            gap: 20px;
+           }
+        
+          .allitem2 .it1{
+            margin-bottom: 15px;
+          }
+          .allitem2 .it2{
+            margin-top: 15px;
+          }
+          .allitem2 .it1 img{
+            height: 101%;
+             width: 105%;
+          }
+          .allitem2 .it2 .img{
+            height: 101%; 
+            width: 105%;
+          }
+           .allitem2 .it2 img{
+            height: 95%; 
+            width: 105%;
+           }
+           .it3{
+            padding-top: 35px; 
+           }
+           .it3 a{
+            padding-left: 20px; 
+           }
+           .allitem3{
+            display: grid;
+            justify-content: center;
+            grid-template-columns: repeat(2,140px) ;
+            grid-template-rows: repeat(2,130px);
+            gap: 20px;
+           }
+           .allitem3 .it1{
+            margin-bottom: 15px;
+           }
+           .allitem3 .it2{
+            margin-top: 15px;
+           }
+           .allitem3 .it1 img{
+            height: 102%;
+             width: 102%;
+           }
+           .allitem3 .it2 img{
+            height: 102%;
+             width: 102%;
+           }
+            
+           .main-div7{
+            border: solid white 2px;
+             align-content: center;
+            margin-left: 20px;
+            background-color: white;
+             margin-top: 75px;  
+           }
+           .main-div7a{
+            border: solid 2px white;
+             padding-bottom: 30px;
+              padding-right: 20px;
+               padding-left: 20px;
+                background-color: rgb(233, 231, 231);
+           }
+           .main-div7a p{
+             font-size: x-large ; 
+             margin-left: 25px;  
+             color: black; 
+           }
+            .main-div7a p a{
+                margin-left: 10px; 
+                font-size: 16px;
+            }
+            
+
+
+           .ank:hover{
+            text-decoration-line: underline;
+        }
+        .ank1{
+            color: white;
+        }
+        .ank2{
+            color: rgb(200, 199, 199);
+        }
+        .ank1:hover{
+            text-decoration-line: underline;
+        }
+         .ank2:hover{
+            text-decoration-line: underline;
+        }

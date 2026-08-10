@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+    }
+        .circle{
+            height: 50px;
+            width: 50px;
+            border: 3px dashed black ;
+            background: lightblue;
+            border-radius: 50%;
+            animation: rotate 4s linear infinite;
+        }
+        @keyframes rotate{
+            0%{
+                transform: rotate(0deg) scale(1);
+            }
+             50%{
+                transform: rotate(180deg) scale(1.4);
+             }
+            100%{
+                transform: rotate(360deg) scale(1);
+            }
+           
+        }
+    </style>
+</head>
+<body>
+      <div class="circle"> 
+      </div>
+</body>
+</html>

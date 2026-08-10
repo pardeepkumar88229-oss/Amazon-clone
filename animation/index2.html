@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+          .solar{
+            height: 300px;
+            width: 300px;
+            position: relative;
+          }  
+          .sun{
+            height: 80px;
+            width: 80px;
+            background: gold;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+          }
+          .orbit{
+            height: 250px;
+            width: 250px;
+            border: 2px dashed white ;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+             transform: translate(-50%, -50%);
+             animation: rotate 5s infinite linear;
+          }
+          .earth{
+            height: 30px;
+            width: 30px;
+            background: blue;
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            top: -15px;
+            transform: translatex(-50%);
+          }
+          @keyframes rotate {
+            from{
+                transform: translate(-50%, -50%) rotate(0deg);
+            }
+            to{
+                transform: translate(-50%, -50%) rotate(360deg);
+            }
+          }
+    </style>
+</head>
+<body style="display: flex; overflow: hidden;  justify-content: center; align-items: center; height: 100vh;  background: black;">
+    <div class="solar">
+    <div class="sun"></div>
+    
+    <div class="orbit">
+        <div class="earth" ></div>
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  height: 100vh;
+  background-color: pink;
+}
+         .heart{
+            height: 100px;
+            width: 100px;
+            background: red;
+            transform: rotate(-45deg);
+            animation: beat 1.4s infinite;
+         }
+         .heart::before{
+             content: "";
+            width: 100px;
+            height: 100px;
+            background: red;
+            border-radius: 50%;
+            position: absolute;
+         }
+         .heart::after{
+            content: "";
+            width: 100px;
+            height: 100px;
+            background: red;
+            border-radius: 50%;
+            position: absolute;
+         }
+         .heart::before{ 
+            top: -50px;
+            left: 0;
+         }
+         .heart::after{
+            left: 50px;
+            top: 0;
+         }
+         @keyframes beat {
+            0%{
+                transform: rotate(-45deg) scale(1);
+            }
+            50%{
+                transform: rotate(-45deg) scale(1.2);
+            }
+            100%{
+                transform: rotate(-45deg) scale(1);
+            }
+         }
+    </style>
+</head>
+<body>
+    <div class="heart"></div>
+</body>
+</html>

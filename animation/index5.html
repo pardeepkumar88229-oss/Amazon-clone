@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .maincircle{
+      height: 250px;
+      width: 250px;
+      border-radius: 50%;
+      background: conic-gradient(coral  var(--myskills),  #fff   var(--myskills));
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    animation: skills 2s forwards;
+    }
+    @property --myskills{
+      syntax: '<percentage>';
+  initial-value: 0%;
+  inherits: false;
+
+    }
+     .maincircle::before{
+      height: 220px;
+      content: "";
+      width: 220px;
+      border-radius: 50%;
+      background-color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    }
+   @keyframes skills{
+    to{
+      --myskills:90%;
+    }
+   }
+   .language{
+    top: 50;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    position: absolute;
+    font-size: larger;
+    text-shadow: 0 0 22px white;
+    margin-top: 30px;
+   }
+   .number{
+     top: 50;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    position: absolute;
+    font-size: 30px;
+    text-shadow: 0 0 22px white;
+   }
+   
+  
+  </style>
+</head>
+<body>
+  <div class="skillscounter">
+    <div class="maincircle"></div>
+    <div class="number">90%</div>
+    <div class="language">html</div>
+  </div>
+  
+</body>
+</html>
